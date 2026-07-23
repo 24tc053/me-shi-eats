@@ -1,0 +1,8 @@
+.godot/
+*.tmp
+*.log
+assets/**/*_chroma.png
+assets/**/*_chroma.png.import
+audio/morning.mp3
+audio/morning.mp3.import
+web/*.import
